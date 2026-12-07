@@ -23,7 +23,7 @@ Casting miracles requires the user to make a DC 7 RES roll before casting. Each 
 - **To Teach the Flock (3)**: Give a target that can be touched a +Power bonus to a skill the Priest is skilled in. 
   
 **(Level 3) Power Up**: Your Power increases by 1. 
-**(Level 5) Sanctuary Ritual**: After an hour of preparation, you may bless an area up to 15 ft. in diameter to give all allies the benefits of one of the following:
+**(Level 5) Sanctuary Ritual**: After a scene of preparation, you may bless an area up to 10 ft. in radius to give all allies the benefits of one of the following:
 - **Peacekeeper**: Targets auto-stabilize here and regain their Level in Stamina at the start of their turns.
 - **Stalwart**: Targets increase armor by their Level Bonus and cannot miss.
 - **Inquisition**: Attacks performed by allies in the circle add their Level to the damage after the attack penalty, if any, are applied.
